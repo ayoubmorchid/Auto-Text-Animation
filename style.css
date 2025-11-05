@@ -1,0 +1,29 @@
+@import url("https://fonts.googleapis.com/css2?family=Permanent+Marker&display=swap");
+
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgb(143, 166, 179);
+  font-family: 'Courier New', Courier, monospace;
+}
+
+.img-gif img {
+  width: 600px;
+  height: 300px;
+  border-radius: 20px;
+}
+
+.img-gif {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  width: 600px;
+  text-align: center;
+  color: rgb(99, 38, 14);
+}
