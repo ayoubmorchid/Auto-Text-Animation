@@ -24,5 +24,5 @@ function updateText() {
   if (careerIndex === careers.length) {
     careerIndex = 0;
   }
-  setTimeout(updateText, 300);
+  setTimeout(updateText, 400);
 }
